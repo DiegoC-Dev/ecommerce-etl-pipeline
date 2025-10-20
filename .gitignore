@@ -1,0 +1,16 @@
+# Entorno Virtual de Python
+venv/
+venv_etl_project/
+mi_entorno_etl/
+
+# Carpetas de datos generados - Se crean al ejecutar los scripts
+raw_data/
+processed_data/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+
+# Archivos de sistema operativo (buena práctica)
+.DS_Store
+Thumbs.db
